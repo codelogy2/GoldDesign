@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="GoldDesign Update Service — کانال رسمی اطلاعات به‌روزرسانی نرم‌افزار GoldDesign">
+  <title>GoldDesign | Update Service</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b0d10;--panel:#12161b;--line:#272d35;--gold:#d7b66a;--muted:#9aa3ad;--text:#edf0f2}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% -15%,#282318 0,transparent 48%),var(--bg);color:var(--text);font-family:Tahoma,"Segoe UI",sans-serif;display:grid;place-items:center;padding:28px}
+    main{width:min(760px,100%)}
+    .brand{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+    .mark{width:44px;height:44px;border:1px solid #8e7542;transform:rotate(45deg);border-radius:8px;display:grid;place-items:center;color:var(--gold);font:700 20px Georgia,serif}
+    .mark span{transform:rotate(-45deg)}
+    .brand-name{font:600 18px "Segoe UI",sans-serif;letter-spacing:2px}
+    .eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px;text-transform:uppercase;margin:0 0 12px}
+    h1{font-size:clamp(30px,6vw,48px);line-height:1.35;margin:0 0 14px;font-weight:600}
+    .intro{color:#b4bbc3;line-height:2;font-size:15px;margin:0 0 28px}
+    .panel{background:linear-gradient(145deg,#171b20,#101317);border:1px solid var(--line);border-radius:16px;padding:22px;margin:18px 0}
+    .panel h2{font-size:16px;margin:0 0 14px}
+    .links{display:grid;gap:10px}
+    a{color:var(--gold);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .endpoint{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 14px;border:1px solid #2b3139;border-radius:10px;background:#0d1014;direction:ltr;text-align:left;font:13px Consolas,monospace}
+    .endpoint small{color:var(--muted);font:12px Tahoma,sans-serif;direction:rtl}
+    .status{display:inline-flex;align-items:center;gap:8px;color:#e5c77f;font-size:13px}
+    .dot{width:8px;height:8px;border-radius:50%;background:#c49b4b;box-shadow:0 0 12px #c49b4b66}
+    .note{color:var(--muted);font-size:13px;line-height:2;margin:12px 0 0}
+    footer{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;color:#707984;font-size:12px;direction:ltr;text-align:center}
+    @media(max-width:520px){body{padding:20px}.panel{padding:17px}.endpoint{font-size:11px;flex-direction:column;align-items:flex-start}}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand"><div class="mark" aria-hidden="true"><span>G</span></div><div class="brand-name">GOLD DESIGN</div></div>
+    <p class="eyebrow">OFFICIAL UPDATE SERVICE</p>
+    <h1>زیرساخت به‌روزرسانی GoldDesign</h1>
+    <p class="intro">این میزبان برای ارائه‌ی اطلاعات کانال‌های انتشار، مانیفست‌ها و راهنمای به‌روزرسانی نرم‌افزار GoldDesign استفاده می‌شود.</p>
+    <section class="panel" aria-labelledby="channels">
+      <h2 id="channels">نقاط دسترسی Metadata</h2>
+      <div class="links">
+        <a class="endpoint" href="./metadata/stable.json"><span>metadata/stable.json</span><small>کانال پایدار · Stable</small></a>
+        <a class="endpoint" href="./metadata/beta.json"><span>metadata/beta.json</span><small>کانال آزمایشی · Beta</small></a>
+        <a class="endpoint" href="./schemas/metadata.schema.json"><span>schemas/metadata.schema.json</span><small>ساختار Metadata</small></a>
+        <a class="endpoint" href="./schemas/manifest.schema.json"><span>schemas/manifest.schema.json</span><small>ساختار Manifest</small></a>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="status"><span class="dot"></span> میزبان وب فعال؛ انتشار آپدیت هنوز غیرفعال است</div>
+      <p class="note">در حال حاضر کانال‌های Stable و Beta در وضعیت غیرفعال قرار دارند. تا زمان انتشار نسخه و مانیفست معتبر، این سرویس هیچ به‌روزرسانی فعالی اعلام نمی‌کند.</p>
+    </section>
+    <footer>GOLDDESIGN · UPDATE INFRASTRUCTURE</footer>
+  </main>
+</body>
+</html>
