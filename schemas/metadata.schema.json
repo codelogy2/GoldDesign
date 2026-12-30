@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codelogy2.github.io/GoldDesign/schemas/metadata.schema.json",
+  "title": "GoldDesign Update Channel Metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "product", "channel", "enabled", "version", "release_tag", "manifest_base_url", "minimum_updater_version"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "product": { "const": "GoldDesign" },
+    "channel": { "enum": ["stable", "beta"] },
+    "enabled": { "type": "boolean" },
+    "version": { "type": ["string", "null"] },
+    "release_tag": { "type": ["string", "null"] },
+    "manifest_base_url": { "type": ["string", "null"], "format": "uri" },
+    "minimum_updater_version": { "type": "string" },
+    "notes": { "type": "string" }
+  }
+}

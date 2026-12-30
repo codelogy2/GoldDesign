@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "product": "GoldDesign",
+  "channel": "beta",
+  "enabled": false,
+  "version": null,
+  "release_tag": null,
+  "manifest_base_url": null,
+  "minimum_updater_version": "3.0.0.0",
+  "notes": "Scaffold only. Beta updates are not published."
+}

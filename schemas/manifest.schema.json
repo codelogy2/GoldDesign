@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://codelogy2.github.io/GoldDesign/schemas/manifest.schema.json",
+  "title": "GoldDesign Update Manifest (unsigned schema)",
+  "description": "Schema only. Client trust requires a valid detached Ed25519 signature over the canonical manifest bytes.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "product", "channel", "version", "platform", "release_tag", "minimum_updater_version", "files"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "product": { "const": "GoldDesign" },
+    "channel": { "enum": ["stable", "beta"] },
+    "version": { "type": "string" },
+    "platform": { "enum": ["windows-7-x64", "windows-10-11-x64"] },
+    "release_tag": { "type": "string" },
+    "minimum_updater_version": { "type": "string" },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "url", "size", "sha256", "operation"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1 },
+          "url": { "type": "string", "format": "uri" },
+          "size": { "type": "integer", "minimum": 0 },
+          "sha256": { "type": "string", "pattern": "^[a-fA-F0-9]{64}$" },
+          "operation": { "enum": ["add", "replace", "delete"] }
+        }
+      }
+    }
+  }
+}
